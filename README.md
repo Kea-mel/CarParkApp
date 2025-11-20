@@ -21,9 +21,9 @@
 ## Endpoints
 | Method | Route           | Description |
 | ------ | --------------- | ----------- |
-| `POST` | `/parking`      | Allocates the first available bay to `{ VehicleReg, VehicleType }`. Returns `{ VehicleReg, SpaceNumber, TimeIn }`. |
+| `POST` | `/parking`      | Allocates the first available bay to `{ VehicleNumberPlate, VehicleType }`. Returns `{ VehicleNumberPlate, SpaceNumber, TimeIn }`. |
 | `GET`  | `/parking`      | Returns `{ AvailableSpaces, OccupiedSpaces }`. |
-| `POST` | `/parking/exit` | De-allocates the bay for `{ VehicleReg }` and returns `{ VehicleReg, VehicleCharge, TimeIn, TimeOut }`. |
+| `POST` | `/parking/exit` | De-allocates the bay for `{ VehicleNumberPlate }` and returns `{ VehicleNumberPlate, VehicleCharge, TimeIn, TimeOut }`. |
 
 `VehicleType` must be one of: 
    `1 = Small`
